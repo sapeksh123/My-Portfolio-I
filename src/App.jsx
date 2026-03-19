@@ -61,7 +61,7 @@ function Nav() {
           <li key={s}><a href={`#${s}`}>{s}</a></li>
         ))}
       </ul>
-      <a className="nav-hire" href='https://drive.google.com/file/d/1zPEVjinYxAgkjP3clvTW_2RxDApGE833/view?usp=sharing' target='_blank' rel='noreferrer'>Download Cv</a>
+      <a className="nav-hire" href='https://drive.google.com/file/d/1m70E8j_Cp7pRkzbl9ycXiJCPwzgDIFUa/view?usp=sharing' target='_blank' rel='noreferrer'>Download Cv</a>
     </nav>
   );
 }
