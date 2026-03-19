@@ -53,7 +53,9 @@ function Nav() {
   }, []);
   return (
     <nav style={scrolled ? { background: 'rgba(10,9,8,0.92)', backdropFilter: 'blur(16px)' } : {}}>
-      <a className="nav-logo" href="#">SV</a>
+      <a className="nav-logo" href="#" aria-label="Sapeksh Vishwakarma home">
+        <img src="/logoSV.png" alt="SV logo" />
+      </a>
       <ul className="nav-links">
         {['experience','skills','projects','contact'].map(s => (
           <li key={s}><a href={`#${s}`}>{s}</a></li>
@@ -137,7 +139,7 @@ function Marquee() {
 /* ── EXPERIENCE ── */
 const EXP = [
   {
-    co: 'ADRS TECHNO PVt LTD', period: 'APR 2025 – PRESENT', role: 'Senior Software Engineer', loc: 'Jabalpur, India',
+    co: 'ADRS TECHNO PVt LTD', period: 'MAY 2024 – PRESENT', role: 'Senior Software Engineer', loc: 'Jabalpur, India',
     tags: ['Python','Django','Node.js','React','PostgreSQL','Redis','AWS','Docker'],
     items: [
       <>Engineered end-to-end full stack solutions with Python (Django), Node.js, React</>,
@@ -148,7 +150,7 @@ const EXP = [
     ],
   },
   {
-    co: 'AHEX TECHNOLOGIES', period: 'JAN 2024 – MAR 2025', role: 'Senior Full Stack Engineer', loc: 'Bangalore, India',
+    co: 'AHEX TECHNOLOGIES', period: 'OCT 2022 – MARCH 2024', role: 'Senior Full Stack Engineer', loc: 'Bangalore, India',
     tags: ['MERN','Flutter','Go','FastAPI','PostgreSQL','Microservices','JWT','OAuth'],
     items: [
       <>Designed microservices architecture for high-traffic enterprise e-commerce platform</>,
@@ -159,7 +161,7 @@ const EXP = [
     ],
   },
   {
-    co: 'JAMTECH TECHNOLOGY', period: 'OCT 2022 – DEC 2023', role: 'Senior Mobile Developer', loc: 'Lucknow, India',
+    co: 'JAMTECH TECHNOLOGY', period: 'JAN 2021 – SEP 2022', role: 'Senior Mobile Developer', loc: 'Lucknow, India',
     tags: ['Flutter','Node.js','MongoDB','Firebase','AWS','Bloc','Provider'],
     items: [
       <>Built cross-platform on-demand service booking app (Flutter + Node.js backend)</>,

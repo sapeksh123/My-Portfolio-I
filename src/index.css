@@ -84,11 +84,19 @@ nav {
   mix-blend-mode: normal;
 }
 .nav-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-family: var(--font-head);
   font-size: 22px;
   letter-spacing: 0.08em;
   color: var(--amber);
   text-decoration: none;
+}
+.nav-logo img {
+  display: block;
+  width: clamp(34px, 3.2vw, 48px);
+  height: auto;
 }
 .nav-links { display: flex; gap: 36px; list-style: none; }
 .nav-links a {
