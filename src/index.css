@@ -95,7 +95,7 @@ nav {
 }
 .nav-logo img {
   display: block;
-  width: clamp(34px, 3.2vw, 48px);
+  width: clamp(44px, 4vw, 60px);
   height: auto;
 }
 .nav-links { display: flex; gap: 36px; list-style: none; }
