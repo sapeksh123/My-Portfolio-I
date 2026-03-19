@@ -95,7 +95,7 @@ nav {
 }
 .nav-logo img {
   display: block;
-  width: clamp(44px, 4vw, 60px);
+  width: clamp(50px, 4.8vw, 68px);
   height: auto;
 }
 .nav-links { display: flex; gap: 36px; list-style: none; }
@@ -586,6 +586,7 @@ footer {
 }
 
 @media (max-width: 640px) {
+  .nav-logo img { width: 54px; }
   .hero-name { line-height: 0.92; }
   .hero-ctas a { width: 100%; justify-content: center; }
   .hnum-val { font-size: 42px; }
